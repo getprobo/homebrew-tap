@@ -4,28 +4,28 @@
 class Prb < Formula
   desc "Probo CLI"
   homepage "https://github.com/getprobo/probo"
-  version "0.280.0"
+  version "0.281.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/getprobo/probo/releases/download/prb/v0.280.0/prb_Darwin_arm64.tar.gz"
-      sha256 "72d6068dbf12261dd9b1fcaba5dc04ce6b3b59c51399ec99f287ef139a3cd209"
+      url "https://github.com/getprobo/probo/releases/download/prb/v0.281.0/prb_Darwin_arm64.tar.gz"
+      sha256 "bdac3821cb5358c1c5d7154a01f64eff5db27b6820d461f592fa7657a4c5e389"
     end
     on_intel do
-      url "https://github.com/getprobo/probo/releases/download/prb/v0.280.0/prb_Darwin_x86_64.tar.gz"
-      sha256 "3ea35101975da4681d6aeef970079fa81a176d25c2f5d85400f92536f8d793c5"
+      url "https://github.com/getprobo/probo/releases/download/prb/v0.281.0/prb_Darwin_x86_64.tar.gz"
+      sha256 "7a6a919aebfbfb94d1bbc4567feeb4eb6b357a898aad18998df35b9c5fbf77fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getprobo/probo/releases/download/prb/v0.280.0/prb_Linux_arm64.tar.gz"
-      sha256 "2906ba7b4a1a700bcd926240272c05178af769dfec7b9e9b0f0a15cb7837c418"
+      url "https://github.com/getprobo/probo/releases/download/prb/v0.281.0/prb_Linux_arm64.tar.gz"
+      sha256 "70e1486bb1afbd49f8c5747c418b69b9676b15afe180e1408b5c0ba4c0e677ab"
     end
     on_intel do
-      url "https://github.com/getprobo/probo/releases/download/prb/v0.280.0/prb_Linux_x86_64.tar.gz"
-      sha256 "cfc175ef7f6544f6c39c459cfeb6e9eb9e701a642c0d5114cbda2cf1f5e5bc28"
+      url "https://github.com/getprobo/probo/releases/download/prb/v0.281.0/prb_Linux_x86_64.tar.gz"
+      sha256 "70af2eca79a8246e560566efc587e097d5c4bceaa42300739c42d5b58fe7b18a"
     end
   end
 
